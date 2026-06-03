@@ -1,0 +1,6 @@
+{
+  "name": "Markdown API Service",
+  "description": "Markdown-as-a-Service API for AI Data Ingestion using Cloudflare Browser Run",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
